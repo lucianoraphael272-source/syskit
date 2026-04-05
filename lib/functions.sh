@@ -22,3 +22,15 @@ find_large_files() {
     echo "=== Fichiers > ${size}Mo dans $dir ==="
     find "$dir" -type f -size +${size}M -exec ls -lh {} \;
 }
+clean_tmp()
+{
+    echo "Nettoyage des fichiers temporaires..."
+
+    if [ -d "/tmp" ]; then
+        sudo rm -rf /tmp/*
+        echo "Nettoyage terminé."
+    else
+        echo "Le dossier /tmp n'existe pas."
+    fi
+}
+clean_tmp
