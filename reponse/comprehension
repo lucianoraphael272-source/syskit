@@ -1,0 +1,35 @@
+##Q1 — Alias vs Fonction
+
+Un alias est un raccourci pour une commande simple.
+Une fonction Bash permet d'exécuter plusieurs commandes et d'utiliser des paramètres.
+
+Exemple :
+Un alias ne peut pas prendre de paramètres comme une fonction.
+
+##Q2 — source vs bash
+source lib/functions.sh
+
+Charge les fonctions dans le shell actuel.
+
+bash lib/functions.sh
+
+Exécute le script dans un nouveau shell.
+
+Pour syskit il faut utiliser source.
+
+##Q3 — Pourquoi une branche
+
+Une branche permet de développer une fonctionnalité sans modifier la branche principale main.
+Si deux développeurs travaillent directement sur main, cela peut créer des conflits.
+
+##Q4 — set -e
+
+set -e arrête le script si une commande échoue.
+
+Cela évite que le script continue avec des erreurs.
+
+##Q5 — Git log
+
+Commande :
+
+git log --oneline --graph --all
